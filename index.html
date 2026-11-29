@@ -17,142 +17,93 @@
     position: fixed; inset: 0; width: 100%; height: 100%;
     display: block; touch-action: none; z-index: 1;
   }
-
   #ui-top {
     position: fixed; top: env(safe-area-inset-top, 12px); left: 10px; right: 10px;
-    margin-top: 8px;
-    display: flex; gap: 8px; pointer-events: none; z-index: 10;
+    margin-top: 8px; display: flex; gap: 8px; pointer-events: none; z-index: 10;
   }
   .cream-panel {
-    background: rgba(246, 244, 232, 0.95);
-    border-radius: 14px; padding: 8px 12px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
-    pointer-events: auto;
+    background: rgba(246, 244, 232, 0.95); border-radius: 14px; padding: 8px 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3); pointer-events: auto;
   }
   #money-panel { flex: 1; }
   #money { font-size: 19px; font-weight: 800; color: #222; line-height: 1.1; }
   #rate { font-size: 10px; color: #666; margin-top: 2px; }
-
   #basket-panel { flex: 1.75; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
   .basket-left { flex: 1; }
   .basket-top-row { display: flex; justify-content: space-between; font-size: 12px; font-weight: bold; color: #333; }
-  .progress-bg {
-    width: 100%; height: 6px; background: #dcd8c8; border-radius: 99px; margin-top: 5px; overflow: hidden;
-  }
+  .progress-bg { width: 100%; height: 6px; background: #dcd8c8; border-radius: 99px; margin-top: 5px; overflow: hidden; }
   #basket-bar { width: 0%; height: 100%; background: #4fa829; transition: width 0.1s; }
   .top-btn {
-    background: #f5b800; border: none; border-radius: 10px;
-    padding: 8px 12px; font-weight: 800; color: #fff; font-size: 13px;
-    text-shadow: 0 1px 2px rgba(0,0,0,0.2); cursor: pointer;
+    background: #f5b800; border: none; border-radius: 10px; padding: 8px 12px;
+    font-weight: 800; color: #fff; font-size: 13px; text-shadow: 0 1px 2px rgba(0,0,0,0.2); cursor: pointer;
   }
   .top-btn:active { transform: scale(0.95); }
   #save-open-btn { background: #dce8d8; color: #243e16; text-shadow: none; padding: 8px 10px; }
-
   #status-bar {
     position: fixed; top: calc(env(safe-area-inset-top, 12px) + 68px); left: 0; right: 0;
-    text-align: center; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,0.85);
-    pointer-events: none; z-index: 5;
+    text-align: center; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,0.85); pointer-events: none; z-index: 5;
   }
   #remain-title { font-size: 11px; font-weight: bold; opacity: 0.95; }
   #remain-count { font-size: 26px; font-weight: 900; letter-spacing: 0.5px; }
   #area-sub { font-size: 10px; font-weight: bold; margin-top: 1px; opacity: 0.95; }
   #four-pill {
-    display: inline-block; margin-top: 4px;
-    background: rgba(246, 244, 232, 0.92); color: #2d4c1e;
-    font-size: 11px; font-weight: 800; padding: 3px 12px;
-    border-radius: 99px; text-shadow: none;
+    display: inline-block; margin-top: 4px; background: rgba(246, 244, 232, 0.92); color: #2d4c1e;
+    font-size: 11px; font-weight: 800; padding: 3px 12px; border-radius: 99px; text-shadow: none;
   }
   #fever-banner {
-    display: none; margin-top: 4px;
-    background: linear-gradient(90deg, #ff6f00, #ffd600);
-    color: #fff; font-size: 11px; font-weight: 900;
-    padding: 3px 14px; border-radius: 99px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    display: none; margin-top: 4px; background: linear-gradient(90deg, #ff6f00, #ffd600);
+    color: #fff; font-size: 11px; font-weight: 900; padding: 3px 14px; border-radius: 99px;
   }
-
-  #left-controls {
-    position: fixed; left: 10px; bottom: 88px;
-    display: flex; flex-direction: column; gap: 8px; z-index: 10;
-  }
+  #left-controls { position: fixed; left: 10px; bottom: 88px; display: flex; flex-direction: column; gap: 8px; z-index: 10; }
   #minimap-wrap {
-    position: relative; width: 100px; height: 100px;
-    border-radius: 14px; overflow: hidden;
-    border: 2px solid rgba(255,255,255,0.9);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.35);
-    background: #2f5e1e;
+    position: relative; width: 100px; height: 100px; border-radius: 14px; overflow: hidden;
+    border: 2px solid rgba(255,255,255,0.9); box-shadow: 0 4px 10px rgba(0,0,0,0.35); background: #2f5e1e;
   }
   #minimap { width: 100%; height: 100%; display: block; }
   #map-label {
-    position: absolute; top: 4px; left: 4px;
-    background: rgba(0,0,0,0.55); color: #fff;
-    font-size: 10px; font-weight: bold; padding: 2px 6px; border-radius: 6px;
-    pointer-events: none;
+    position: absolute; top: 4px; left: 4px; background: rgba(0,0,0,0.55); color: #fff;
+    font-size: 10px; font-weight: bold; padding: 2px 6px; border-radius: 6px; pointer-events: none;
   }
   #shop-btn {
-    background: rgba(246, 244, 232, 0.95); border: none; border-radius: 12px;
-    padding: 9px 10px; font-size: 13px; font-weight: 800; color: #2d5a88;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.3); cursor: pointer;
+    background: rgba(246, 244, 232, 0.95); border: none; border-radius: 12px; padding: 9px 10px;
+    font-size: 13px; font-weight: 800; color: #2d5a88; box-shadow: 0 3px 8px rgba(0,0,0,0.3); cursor: pointer;
   }
-
-  #right-controls {
-    position: fixed; right: 10px; bottom: 88px;
-    display: flex; flex-direction: column; gap: 8px; z-index: 10;
-  }
+  #right-controls { position: fixed; right: 10px; bottom: 88px; display: flex; flex-direction: column; gap: 8px; z-index: 10; }
   .circle-btn {
-    width: 44px; height: 44px; border-radius: 13px; border: none;
-    background: rgba(246, 244, 232, 0.95);
-    font-size: 20px; display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.3); cursor: pointer;
+    width: 44px; height: 44px; border-radius: 13px; border: none; background: rgba(246, 244, 232, 0.95);
+    font-size: 20px; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 8px rgba(0,0,0,0.3); cursor: pointer;
   }
   .circle-btn.active-mode { background: #fff3c4; border: 2px solid #f5b800; }
-
   #tool-dock {
-    position: fixed; left: 10px; right: 10px; bottom: 14px;
-    background: rgba(246, 244, 232, 0.95);
-    border-radius: 16px; padding: 6px;
-    display: flex; gap: 6px; z-index: 10;
-    box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+    position: fixed; left: 10px; right: 10px; bottom: 14px; background: rgba(246, 244, 232, 0.95);
+    border-radius: 16px; padding: 6px; display: flex; gap: 6px; z-index: 10; box-shadow: 0 4px 14px rgba(0,0,0,0.35);
   }
   .tool-slot {
-    flex: 1; border: 2px solid transparent; border-radius: 12px;
-    background: rgba(255,255,255,0.7); padding: 5px 2px;
-    text-align: center; cursor: pointer;
+    flex: 1; border: 2px solid transparent; border-radius: 12px; background: rgba(255,255,255,0.7);
+    padding: 5px 2px; text-align: center; cursor: pointer;
   }
   .tool-slot.selected { border-color: #4fa829; background: #eef9e8; }
   .tool-slot.locked { opacity: 0.65; }
   .tool-icon { font-size: 20px; line-height: 1.1; }
   .tool-label { font-size: 10px; font-weight: 800; color: #2d4c1e; margin-top: 2px; }
-
   .overlay-modal {
-    position: fixed; inset: 0; background: rgba(0,0,0,0.6);
-    display: none; align-items: flex-end; justify-content: center; z-index: 30;
+    position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: none; align-items: flex-end; justify-content: center; z-index: 30;
   }
   .overlay-modal.open { display: flex; }
   .sheet-box {
-    background: #f8f7f0; width: 100%; max-width: 520px;
-    border-radius: 22px 22px 0 0; padding: 16px 16px 28px;
-    max-height: 78vh; overflow-y: auto;
+    background: #f8f7f0; width: 100%; max-width: 520px; border-radius: 22px 22px 0 0;
+    padding: 16px 16px 28px; max-height: 78vh; overflow-y: auto;
   }
-  .sheet-header {
-    display: flex; justify-content: space-between; align-items: center;
-    padding-bottom: 10px; border-bottom: 1px solid #ddd; margin-bottom: 12px;
-  }
+  .sheet-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #ddd; margin-bottom: 12px; }
   .sheet-title { font-size: 16px; font-weight: 800; color: #222; }
-  .close-x {
-    background: #e0ded3; border: none; border-radius: 50%;
-    width: 30px; height: 30px; font-size: 16px; font-weight: bold;
-  }
+  .close-x { background: #e0ded3; border: none; border-radius: 50%; width: 30px; height: 30px; font-size: 16px; font-weight: bold; }
   .up-item {
-    background: #fff; border-radius: 14px; padding: 12px;
-    margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+    background: #fff; border-radius: 14px; padding: 12px; margin-bottom: 8px;
+    display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.06);
   }
   .up-info h4 { margin: 0; font-size: 14px; color: #222; }
   .up-info p { margin: 3px 0 0; font-size: 11px; color: #666; }
-  .buy-btn {
-    background: #4fa829; color: #fff; border: none; border-radius: 10px;
-    padding: 9px 13px; font-weight: 800; font-size: 12px; min-width: 88px;
-  }
+  .buy-btn { background: #4fa829; color: #fff; border: none; border-radius: 10px; padding: 9px 13px; font-weight: 800; font-size: 12px; min-width: 88px; }
   .buy-btn:disabled { background: #ccc; }
 </style>
 </head>
@@ -228,7 +179,7 @@
         <button class="close-x" id="close-save" type="button">×</button>
       </div>
       <p style="font-size:12px;color:#555;margin-top:0;line-height:1.5;">
-        ブラウザ内で自動セーブされます。さらに「ファイルに保存」を押すと端末に <b>clover_save.json</b> として直接保存でき、いつでも復元できます。
+        ブラウザ内で自動セーブされます。「ファイルに保存」を押すと端末に <b>clover_save.json</b> として直接保存でき、いつでも復元できます。
       </p>
       <div style="display:flex;gap:8px;">
         <button id="file-save-btn" class="buy-btn" style="flex:1;background:#f5b800;color:#222;padding:12px;" type="button">📥 ファイルに保存</button>
@@ -239,18 +190,20 @@
   </div>
 
 <script>
-const SAVE_KEY = 'clover_100m_full_v1';
+const SAVE_KEY = 'clover_100m_v3';
 const TOTAL_CLOVERS = 100000000;
 const WORLD_SIZE = 3200;
 const GRID_N = 32;
 
 const TOOLS = [
-  { name: '指先', icon: '☝️', cost: 0, r: 38, p: 1 },
-  { name: 'ホウキ', icon: '🧹', cost: 1500, r: 62, p: 3 },
-  { name: 'カマ', icon: '🌙', cost: 12000, r: 90, p: 8 },
-  { name: '草刈機', icon: '🛒', cost: 80000, r: 125, p: 22 },
-  { name: 'トラクター', icon: '🚜', cost: 500000, r: 175, p: 60 }
+  { id: 0, name: '指先', icon: '☝️', cost: 0, r: 38, p: 1 },
+  { id: 1, name: 'ホウキ', icon: '🧹', cost: 1500, r: 62, p: 3 },
+  { id: 2, name: 'カマ', icon: '🌙', cost: 12000, r: 90, p: 8 },
+  { id: 3, name: '草刈機', icon: '🛒', cost: 80000, r: 125, p: 22 },
+  { id: 4, name: 'トラクター', icon: '🚜', cost: 500000, r: 175, p: 60 }
 ];
 
 const UPGRADES = [
   { id: 'basket', name: 'かご容量拡張', base: 200, mult: 1.6, max: 999, desc: lv => `最大容量: ${(300 + (lv - 1) * 300).toLocaleString()}本` },
+  { id: 'price', name: 'クローバー品質向上', base: 250, mult: 1.65, max: 999, desc: lv => `基本単価: ¥${10 + (lv - 1) * 5}` },
+  { id: 'crit', name: '会心の刈り取り', base: 600, mult: 1.8, max: 25, desc: lv => `確率 ${lv * 2}% で収穫量5倍` },
